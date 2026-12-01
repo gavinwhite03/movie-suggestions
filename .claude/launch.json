@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jupyter",
+      "runtimeExecutable": "C:/Users/anoth/movie_suggestions/analysis/.venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "-m", "jupyterlab",
+        "--no-browser",
+        "--port", "8888",
+        "--ServerApp.ip=127.0.0.1",
+        "--ServerApp.root_dir=C:/Users/anoth/movie_suggestions/analysis"
+      ],
+      "port": 8888
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/anoth/movie_suggestions/web", "run", "dev", "--", "--port", "3002"],
+      "port": 3002,
+      "autoPort": false
+    }
+  ]
+}
